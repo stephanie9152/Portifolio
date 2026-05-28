@@ -1,0 +1,161 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #121212;
+  color: #fff;
+  line-height: 1.6;
+}
+
+
+header {
+  background: #1e1e1e;
+  padding: 15px 40px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #a259ff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #a259ff;
+}
+
+
+.btn {
+  background: #a259ff;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #8a3dff;
+}
+
+.btn-outline {
+  border: 2px solid #a259ff;
+  color: #a259ff;
+  padding: 8px 18px;
+  text-decoration: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  background: #a259ff;
+  color: #fff;
+}
+
+
+.inicio {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 60px 40px;
+  gap: 40px;
+}
+
+.inicio-text h2 span {
+  color: #a259ff;
+}
+
+.inicio-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.social {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.inicio-photo {
+  justify-self: end; 
+}
+
+.inicio-photo img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 10px;
+}
+
+
+.sobre {
+  display: none; 
+  background: #1e1e1e;
+  padding: 40px;
+  margin: 20px;
+  border-radius: 10px;
+  animation: fadeIn 0.5s ease forwards;
+}
+
+.projetos {
+  display: none;
+  background: #1e1e1e;
+  padding: 40px;
+  margin: 20px;
+  border-radius: 10px;
+  animation: fadeIn 0.5s ease forwards;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+.focus {
+  display: flex;
+  justify-content: space-around;
+  background: #1e1e1e;
+  padding: 40px;
+}
+
+.focus-item h4 {
+  color: #a259ff;
+  margin-bottom: 10px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .inicio {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .inicio-photo {
+    margin-top: 20px;
+    justify-self: center;
+  }
+
+  .nav-links {
+    display: none; /* pode virar menu hamburguer depois */
+  }
+}
